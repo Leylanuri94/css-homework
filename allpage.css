@@ -1,0 +1,156 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+header {
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+
+
+        .logo {
+            display: flex;
+            margin: 30px;
+
+            h2 {
+                margin: 5px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: darkcyan;
+                font-size: 30px;
+
+            }
+
+            img {
+                width: 40px;
+                height: 40px;
+
+
+            }
+        }
+    }
+
+    ul {
+        display: flex;
+        width: 500px;
+        gap: 70px;
+        margin: 50px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 25px;
+        opacity: 70%;
+
+        a {
+            color: #212529;
+        }
+
+        .photo {
+            text-decoration: rgb(30, 146, 192) underline solid 4px;
+
+
+        }
+
+
+    }
+
+    .header {
+        background-image: url(https://miro.medium.com/v2/1*UCKiajydgfkt2c-PPc8Eug.jpeg);
+        height: 350px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+
+        input {
+
+
+
+            background-color: white;
+            width: 300px;
+            height: 40px;
+
+        }
+
+        button {
+            background-color: rgb(6, 43, 6);
+
+            &:hover {
+
+                background-color: rgb(50, 15, 175);
+
+            }
+
+            width: 80px;
+            height: 40px;
+
+
+
+
+
+
+
+        }
+
+
+
+
+
+    }
+
+
+
+}
+
+body{
+
+  main{
+
+      section{
+          
+          .container {
+        
+              
+              .boxs {
+                  display: flex;
+                  justify-content: center;
+                  img{
+                      width: 300px;
+                    
+
+                    }             
+                }
+                
+                
+                box {
+                    display: flex;
+                    justify-content: space-between;
+
+                }
+                
+                
+            }
+            
+        }
+        
+    }  
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
